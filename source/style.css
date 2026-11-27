@@ -1,0 +1,17 @@
+@page { size: A4; margin: 20mm 21mm; }
+body { font: 10.6pt/1.5 "Calibri","Carlito","Helvetica Neue",Arial,sans-serif; color:#1b1f24; background:#fff; max-width:none; margin:0; padding:0; }
+header#title-block-header { margin-bottom: 10pt; }
+h1.title { font-size: 20pt; color:#1F4E79; line-height:1.2; margin:0 0 4pt; text-align:left; }
+p.subtitle { font-size: 12pt; color:#44546a; margin:0 0 10pt; text-align:left; }
+h1 { font-size: 15pt; color:#1F4E79; margin: 16pt 0 5pt; border-bottom: 1px solid #c9d5e1; padding-bottom: 2pt; }
+h2 { font-size: 12.3pt; color:#1F4E79; margin: 11pt 0 4pt; }
+p { margin: 0 0 6pt; } ul, ol { margin: 0 0 6pt; padding-left: 18pt; } li { margin-bottom: 2pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9.2pt; line-height: 1.35; margin: 6pt 0 10pt; page-break-inside: avoid; }
+th, td { border: 1px solid #a6b4c2; padding: 3pt 5pt; vertical-align: top; text-align: left; }
+th { background: #E6EEF5; }
+math[display="block"] { margin: 6pt 0; }
+a { color:#1F4E79; text-decoration:none; word-break: break-all; }
+h1, h2 { page-break-after: avoid; }
+#risks-and-mitigation { page-break-before: always; }
+p, li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+td p, th p, td, th { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
